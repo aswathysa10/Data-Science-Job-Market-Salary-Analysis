@@ -45,4 +45,4 @@ This project helped me understand the data science job market, analyse salary pa
 ## Project Type
 Individual Academic Project
 
-**Created by:** Aswathy S
+## Author : Aswathy S
